@@ -1,0 +1,17 @@
+{
+ "name": "wslb_forward",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.2571,
+ "chance": 0.7694,
+ "first10_loss": 3.20771,
+ "last10_loss": 2.83227,
+ "gpu_h": 0.02,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:50",
+ "notes": "Forward loss correction (Patrini et al. 2017): T estimated from the cross-entropy reference network (per class the crop at the 97th percentile of p_i, T_i = p(x*)), then CE on log(softmax(z) T); actual label noise 0.391; mean diag(T) 0.163; 4000 steps; seed 777"
+}
